@@ -21,7 +21,7 @@ Welcome to the googleCalendar wiki!
 
 [GET] /calendar/:calendarid/events 
 
-[POST] /calendar/:calendarid/events/watch 
+[POST] /calendar/:calendarid/events/watch  **[WEB_HOOK]**
 
 [GET] /calendar/:calendarid/events/:eventid 
 
