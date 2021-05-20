@@ -8,8 +8,6 @@ Welcome to the googleCalendar wiki!
 
 [GET] /calendar
 
-[POST] /calendar/watch 
-
 [GET] /calendar/:calendarid
 
 [PUT] /calendar/:calendarid
