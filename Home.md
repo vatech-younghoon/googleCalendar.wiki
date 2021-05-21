@@ -7,7 +7,9 @@
 
 ### 이벤트
 
-[POST /calendars/:calendarid/events/watch]  **[WEB_HOOK event watch 엔드포인트]**
+[POST /calendars/:calendarid/events/watch]  **[notification 구독]**
+
+[POST /calendars/:calendarid/channel/stop]  **[notification 구독취소]**
 
 [POST /calendars/:calendarid/events 이벤트 생성]
 
