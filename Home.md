@@ -1,33 +1,23 @@
-Welcome to the googleCalendar wiki!
-
 ## baseUrl: cvboard.develop.vsmart00.com
 
 ### 캘린더 
 
-[POST] /calendar 
-
-[GET] /calendar
-
-[GET] /calendar/:calendarid
-
-[PUT] /calendar/:calendarid
-
-[DELETE] /calendar/:calendarid
+[GET /calendars 캘린더 리스트 조회](https://github.com/vatech-younghoon/googleCalendar/wiki)
 
 
 ### 이벤트
 
-[POST] /calendar/:calendarid/events 
+[POST /calendars/:calendarid/events/watch]  **[WEB_HOOK event watch 엔드포인트]**
 
-[GET] /calendar/:calendarid/events 
+[POST /calendars/:calendarid/events 이벤트 생성]
 
-[POST] /calendar/:calendarid/events/watch  **[WEB_HOOK]**
+[GET /calendars/:calendarid/events 이벤트 리스트 조회]
 
-[GET] /calendar/:calendarid/events/:eventid 
+[GET /calendars/:calendarid/events/:eventid 이벤트 상세 조회 ]
 
-[PUT] /calendar/:calendarid/events/:eventid 
+[PUT /calendars/:calendarid/events/:eventid 이벤트 수정]
 
-[DELETE] /calendar/:calendarid/events/:eventid
+[DELETE /calendar/:calendarid/events/:eventid 이벤트 삭제]
 
 
 
