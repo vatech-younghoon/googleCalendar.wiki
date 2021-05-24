@@ -1,3 +1,10 @@
+유효하지 않은 api token
+```json
+{
+    "message": "Invalid Credentials"
+}
+```
+
 성공
 ```json
 {
