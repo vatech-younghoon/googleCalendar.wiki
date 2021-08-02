@@ -14,48 +14,45 @@ authorization: clever accssToken
 ### 요청 바디
 | key | type           | Nullable          | description |
 | ----| -------------------- | ------------------------- | --- |
-|  reservation   | Object | false | DynamoDB 또는 MongoDB 상관없이 구글 캘린더에 동기화 시키고싶은 Reservation item.|
-|params.summary| String | false | Google Calendar상에서 캘린더 이름 ```CLEVER[사용자이름]``` 형식으로 항상 보내주세요. |
+|  reservation   | Object | false | CVGraph에서 reservation 생성후 리턴되는 객체 그대로 넘겨주세요.  ex) ```const ret = await context.models.reservation.insert(args, context)``` 일때 ```ret``` 객체를 넘겨주세요. |
 
 
+### Request Body
 ```json
 {
     "reservation": {
         "content": {
             "patient": {
-                "doctor": "7d4bfeae-e871-4833-a66c-0fc3e22ed6c9",
+                "doctor": "c3703eab-9557-41a3-b8ab-024fa18e9653",
                 "newOrExistingPatient": false,
                 "next": [
                     {
-                        "cc": "C/I",
                         "selectedTeeth": [
                             13,
                             12,
-                            43,
-                            42
-                        ]
+                            11
+                        ],
+                        "_id": "6107aa2c441f893a3b148212",
+                        "cc": "C/E, Inlay Prep, asdasd"
                     }
                 ],
-                "patient": "3d7c7211-2c10-4693-b74f-07a96ddc5905",
+                "patient": "20f74010-8776-4d3b-83c0-aeaa1124a68f",
                 "staff": "",
                 "timeSpent": 10
             }
         },
-        "createTime": 1623226145,
-        "dateBegin": 1623224400,
-        "dateEnd": 1623225000,
         "hospitalId": "vatech",
-        "id": "104d338a-b9af-46fa-a4af-deab2305dead",
-        "lastModifiedStaff": "user00",
-        "lastModifiedTime": 1623226145,
-        "note": "너무너무 건강",
-        "patient": "3d7c7211-2c10-4693-b74f-07a96ddc5905",
+        "id": "761d3e28-2f11-457f-9020-4d368ed5b343",
+        "dateBegin": "1970-01-19T20:11:30.000Z",
+        "dateEnd": "1970-01-19T20:11:30.600Z",
+        "note": "",
         "phoneNumber": "",
         "status": "3",
-        "type": "0"
-    },
-    "params": {
-        "summary": "clever [yh]"
+        "patient": "20f74010-8776-4d3b-83c0-aeaa1124a68f",
+        "type": "0",
+        "createTime": "1970-01-19T20:11:32.268Z",
+        "lastModifiedStaff": "user00",
+        "lastModifiedTime": 1627892268
     }
 }
 ```
