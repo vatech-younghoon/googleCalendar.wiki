@@ -7,7 +7,7 @@
 ### 요청 헤더
 ```json
 Content-Type: application/json
-gtoken: `구글 accessToken`
+gtoken: `accessToken`
 authorization: : 'Bearer JWT'
 ```
 
