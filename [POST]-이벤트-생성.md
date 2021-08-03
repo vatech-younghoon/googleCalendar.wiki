@@ -4,10 +4,17 @@
 | ------ | -------------------- | ------------------------- |
 | POST    | /event | 구글 캘린더에 이벤트 추가. |
 
+
+
 ### 요청 헤더
+| key | type           | Nullable          | description |
+| ----| -------------------- | ------------------------- | --- |
+|  Content-Type   | String | false| |
+|gtoken| String | false | oauth access token|
+
 ```json
 Content-Type: application/json
-authorization: clever accssToken
+gtoken: ya29.a0ARrdaM_jSa3lVXLCb1jfvW0SHM_XJJ64OaQ31JVtIJFgrY9F9ISBcNS-B7NL2LbfatD-TIxTqRECF7mvtOXr0ciVwOmlf3ES1mAyAxo4iz1f3BwPJbnIqOJNPwDVNQxBt7OQXC4VysZjl3tqJHGiVek0a-Uw
 ```
 
 ### 요청 바디
