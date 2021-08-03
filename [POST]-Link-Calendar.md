@@ -25,7 +25,7 @@ authorization: : 'Bearer JWT'
 ```
 
 
-#### 성공
+## 성공
 **status code: 200**
 ```json
 {
@@ -40,7 +40,13 @@ authorization: : 'Bearer JWT'
 }
 ```
 
-#### 실패
+## 실패
+* 토큰기간이 만료됨
+```json
+{
+    "message": "ErrorCode: OAUTH02\n Message: Invalid Credentials "
+}
+```
 
 * 헤더에 oAuth 토큰이 없는 경우
 **status code: 401**
