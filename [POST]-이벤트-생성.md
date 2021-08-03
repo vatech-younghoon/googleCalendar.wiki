@@ -6,15 +6,15 @@
 
 
 
+
 ### 요청 헤더
 | key | type           | Nullable          | description |
 | ----| -------------------- | ------------------------- | --- |
 |  Content-Type   | String | false| |
-|gtoken| String | false | oauth access token|
-
+|authorization| String | false | clever jwt|
 ```json
 Content-Type: application/json
-gtoken: ya29.a0ARrdaM_jSa3lVXLCb1jfvW0SHM_XJJ64OaQ31JVtIJFgrY9F9ISBcNS-B7NL2LbfatD-TIxTqRECF7mvtOXr0ciVwOmlf3ES1mAyAxo4iz1f3BwPJbnIqOJNPwDVNQxBt7OQXC4VysZjl3tqJHGiVek0a-Uw
+authorization: : Bearer eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjBhMXhBUzRoVWNqaWtMaDJQRV9Bc3NweC1uSkNDX2Iyaktucm16c3h2TkUifQ.eyJob3NwaXRhbElkIjoidmF0ZWNoIiwibG9naW5JZCI6InVzZXIwMCIsIm5hbWUiOiJDbGV2ZXIiLCJqdGkiOiJIcVVLQmUwNERFSUNKaFJCZEpLUWgiLCJpYXQiOjE2Mjc5NTM2MzcsImV4cCI6MTYyNzk5NjgzNywic2NvcGUiOiJvcGVuaWQiLCJpc3MiOiJodHRwczovL2N2YXV0aC5kZXZlbG9wLnZzbWFydDAwLmNvbSIsImF1ZCI6ImNsZXZlciIsImlzc3VlcklkIjoiQ2xldmVyIn0.uvEV-M5VRXPAfmCU40w2tdK7YzEAnqVD_Tfvt-n38lef80r8Acg0VXFqUfe7B1umd-IBXhMxM2Xvqz20JeBMww
 ```
 
 ### 요청 바디
