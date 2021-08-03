@@ -2,13 +2,16 @@
 
 | 메소드 | 엔드포인트            | 기능 요약                 |
 | ------ | -------------------- | ------------------------- |
-| put    | /calendars | 캘린더 리스트 조회 |
+| put    | /calendars | 이벤트 수정 |
 
 ### 요청 헤더
+| key | type           | Nullable          | description |
+| ----| -------------------- | ------------------------- | --- |
+|  Content-Type   | String | false| |
+|authorization| String | false | clever jwt|
 ```json
 Content-Type: application/json
-token: `구글 accessToken`
-authorization: : 'clever JWT'
+authorization: : Bearer eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjBhMXhBUzRoVWNqaWtMaDJQRV9Bc3NweC1uSkNDX2Iyaktucm16c3h2TkUifQ.eyJob3NwaXRhbElkIjoidmF0ZWNoIiwibG9naW5JZCI6InVzZXIwMCIsIm5hbWUiOiJDbGV2ZXIiLCJqdGkiOiJIcVVLQmUwNERFSUNKaFJCZEpLUWgiLCJpYXQiOjE2Mjc5NTM2MzcsImV4cCI6MTYyNzk5NjgzNywic2NvcGUiOiJvcGVuaWQiLCJpc3MiOiJodHRwczovL2N2YXV0aC5kZXZlbG9wLnZzbWFydDAwLmNvbSIsImF1ZCI6ImNsZXZlciIsImlzc3VlcklkIjoiQ2xldmVyIn0.uvEV-M5VRXPAfmCU40w2tdK7YzEAnqVD_Tfvt-n38lef80r8Acg0VXFqUfe7B1umd-IBXhMxM2Xvqz20JeBMww
 ```
 
 ### 요청 바디
