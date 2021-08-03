@@ -58,15 +58,9 @@ authorization: clever accssToken
 
 
 #### 성공
-**status code: 200**
+**status code: 201**
 ```json
-{
-    "kind": "api#channel",
-    "id": "54e6e71a-2aa3-4cc4-b9a6-0d22d672f5a2",
-    "resourceId": "Xo9hTRXVzAwtvwzEm6BvScHdNrw",
-    "resourceUri": "https://www.googleapis.com/calendar/v3/calendars/primary/events?alt=json",
-    "expiration": "1622438365000"
-}
+true
 ```
 
 #### 실패
@@ -80,18 +74,16 @@ authorization: clever accssToken
 }
 ```
 
-* 유효하지 않은 api token
-**status code: 500**
-
+* 서비스 계정에 해당 캘린더의 권한이 없을경우
+**status code: 400**
 ```json
 {
-    "message": "Invalid Credentials"
+    "message": "ErrorCode: AUTH02\n Message: Does not have authorization at service account "
 }
 ```
 
 * 서버 내부 에러
 **status code: 500**
-
 ```json
 {
     "message": "Internal Server Error"
