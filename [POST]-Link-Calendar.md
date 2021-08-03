@@ -41,6 +41,7 @@ authorization: : 'Bearer JWT'
 ```
 
 ## 실패
+
 * 토큰기간이 만료됨
 ```json
 {
@@ -56,6 +57,7 @@ authorization: : 'Bearer JWT'
 }
 ```
 
+
 * 이미 연결이 되어 있다면.
 **status code: 400**
 ```json
@@ -63,6 +65,7 @@ authorization: : 'Bearer JWT'
     "message": "ErrorCode: LINK01\n Message: already linked googleAccount"
 }
 ```
+
 
 * ServerError
 **status code: 500**
