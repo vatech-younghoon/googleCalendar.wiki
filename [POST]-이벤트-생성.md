@@ -2,19 +2,19 @@
 
 | 메소드 | 엔드포인트            | 기능 요약                 |
 | ------ | -------------------- | ------------------------- |
-| POST    | /calendars | 구글 캘린더에 이벤트 추가. |
+| POST    | /event | 구글 캘린더에 이벤트 추가. |
 
 ### 요청 헤더
 ```json
 Content-Type: application/json
-token: `구글 accessToken`
 authorization: clever accssToken
 ```
 
 ### 요청 바디
 | key | type           | Nullable          | description |
 | ----| -------------------- | ------------------------- | --- |
-|  reservation   | Object | false | CVGraph에서 reservation 생성후 리턴되는 객체 그대로 넘겨주세요.  ex) ```const ret = await context.models.reservation.insert(args, context)``` 일때 ```ret``` 객체를 넘겨주세요. |
+|  reservation   | Object | false | CVGraph에서 reservation 생성후 리턴되는 객체 그대로 넘겨주세요. 
+ ex) ```const ret = await context.models.reservation.insert(args, context)``` 일때 ```ret``` 객체를 넘겨주세요. |
 
 
 ### Request Body
