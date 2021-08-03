@@ -10,7 +10,7 @@
 
 [POST /calendars/link 구글 계정 연동](https://github.com/vatech-younghoon/googleCalendar/wiki/%5BPOST%5D-Link-Calendar)
 
-[POST /calendars/unlink 구글 계정 연동 취소]
+[DELETE /calendars/link 구글 계정 연동 취소](https://github.com/vatech-younghoon/googleCalendar/wiki/%5BDELETE%5D-%EC%BA%98%EB%A6%B0%EB%8D%94-Unlink)
 
 
 [POST /event 이벤트 생성](https://github.com/vatech-younghoon/googleCalendar/wiki/%5BPOST%5D-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%83%9D%EC%84%B1)
