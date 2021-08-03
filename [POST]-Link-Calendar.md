@@ -7,21 +7,20 @@
 ### 요청 헤더
 ```json
 Content-Type: application/json
-token: `구글 accessToken`
+gtoken: `구글 accessToken`
 authorization: : 'Bearer JWT'
 ```
 
 ### 요청 바디
 | key | type           | Nullable          | description |
 | ----| -------------------- | ------------------------- | --- |
-|  timeZone   | String | true | timeZone [DatabaseName](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)으로 적어주세요.|
-|params.summary| String | false | Google Calendar상에서 캘린더 이름 ```CLEVER[사용자이름]``` 형식으로 항상 보내주세요. |
-
-요청 바디에 reservation item이 [Post](https://github.com/vatech-younghoon/cvcalendar/wiki/%5BPost%5D--Event-%EC%83%9D%EC%84%B1)와 다른 점이 있다면 **Google attriubute** 가 추가되어있습니다. 
+|  timeZone   | String | false| timeZone [DatabaseName](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)으로 적어주세요.|
+|email| String | false | link시 link정보에 저장되는 구글 이메일을 전달해 주세요. |
 
 ```json
 {
-    "timeZone":"Asia/Ho_Chi_Minh"
+    "timeZone":"Asia/Ho_Chi_Minh",
+    "email":"test@google.com"
 }
 ```
 
@@ -29,30 +28,37 @@ authorization: : 'Bearer JWT'
 #### 성공
 **status code: 200**
 ```json
-
+{
+    "kind": "calendar#aclRule",
+    "etag": "\"00001627954360393000\"",
+    "id": "user:clever@vtplatform-319901.iam.gserviceaccount.com",
+    "scope": {
+        "type": "user",
+        "value": "clever@vtplatform-319901.iam.gserviceaccount.com"
+    },
+    "role": "writer"
+}
 ```
 
 #### 실패
 
-* 헤더에 토큰이 없는 경우
+* 헤더에 oAuth 토큰이 없는 경우
+**status code: 401**
+```json
+{
+    "message": "ErrorCode: OAUTH01\n Message: oAuth Token not found "
+}
+```
+
+* 이미 연결이 되어 있다면.
 **status code: 400**
-
 ```json
 {
-    "message": "null value"
+    "message": "ErrorCode: LINK01\n Message: already linked googleAccount"
 }
 ```
 
-* 유효하지 않은 api token
-**status code: 500**
-
-```json
-{
-    "message": "Invalid Credentials"
-}
-```
-
-* 서버 내부 에러
+* ServerError
 **status code: 500**
 
 ```json
