@@ -15,7 +15,7 @@
 
 [POST /event 이벤트 생성](https://github.com/vatech-younghoon/cvcalendar/wiki/%5BPost%5D--Event-%EC%83%9D%EC%84%B1)
 
-[PUT /event 이벤트 수정](https://github.com/vatech-younghoon/cvcalendar/wiki/%5BPut%5D--event-%EC%88%98%EC%A0%95)
+[PUT /event/:id 이벤트 수정](https://github.com/vatech-younghoon/cvcalendar/wiki/%5BPut%5D--event-%EC%88%98%EC%A0%95)
 
 [DELETE /event/:id 이벤트 삭제](https://github.com/vatech-younghoon/cvcalendar/wiki/%5BDELETE%5D-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C)
 
