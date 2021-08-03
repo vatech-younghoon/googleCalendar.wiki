@@ -13,8 +13,7 @@ authorization: clever accssToken
 ### 요청 바디
 | key | type           | Nullable          | description |
 | ----| -------------------- | ------------------------- | --- |
-|  reservation   | Object | false | CVGraph에서 reservation 생성후 리턴되는 객체 그대로 넘겨주세요. 
- ex) ```const ret = await context.models.reservation.insert(args, context)``` 일때 ```ret``` 객체를 넘겨주세요. |
+|  reservation   | Object | false | CVGraph에서 reservation 생성후 리턴되는 객체 그대로 넘겨주세요.  ex) ```const ret = await context.models.reservation.insert(args, context)``` 일때 ```ret``` 객체를 넘겨주세요. |
 
 
 ### Request Body
